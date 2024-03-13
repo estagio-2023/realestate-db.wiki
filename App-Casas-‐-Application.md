@@ -10,7 +10,7 @@
 <h3 align="center">Aplicação Casas</h3>
 
   <p align="center">
-    Uma aplicação que permite listar a sua casa no mercado imobiliário.
+    An application that allows you to list your home on the real estate market.
     <br />
     <br />
     ·
@@ -22,7 +22,9 @@
 <!-- About the project -->
 ## About the project
 
-<img src="https://github.com/estagio-2023/appcasas-db/raw/master/imagens/product_demo.png"></img>
+<div align="center">
+      <img src="https://github.com/estagio-2023/appcasas-db/raw/master/imagens/product_demo.png"/>
+</div>
 
 ### Definitions
 - **Property**: property that is inserted in order to be advertised in our application.
@@ -46,28 +48,29 @@
 (T0, T1, T2, T3, T4, T5)
 
 ### Business Rules
-Os vendedores estão associados a um imóvel, por forma a ficarem responsáveis pelas visitas e burocracias, no caso de uma proposta para aquisição da propriedade.
-Cada imóvel anunciado possui um vendedor associado.
+Sellers are associated with a property, so they are responsible for visits and bureaucracy, in the case of a proposal to acquire the property.
+Each advertised property has an associated seller.
 
-Sempre que um cliente pretenda fazer uso da plataforma para anunciar a sua propriedade, deve registar-se.
-Este deve providenciar todas as informações necessárias (Nome, Email, Palavra Passe).
+Whenever a client wishes to use the platform to advertise their property, they must register.
+He must provide all the necessary information (Name, Email, Password).
 
-No momento em que regista a propriedade para ser anunciada, o cliente deve indicar quais as comodidades que tem, o tipo de imóvel, a cidade onde pertence e a tipologia da mesma.
+When registering the property to be advertised, the client must indicate what amenities it has, the type of property, the city where it belongs and its type.
 
-Sempre que um potencial comprador, queira visitar a casa, devemos registar as suas informações (nome, email)
+Whenever a potential buyer wants to visit the house, we must register their information (name, email)
 
-### Tecnologias
+### Technologies
 
 * [![Angular][Angular.io]][Angular-url]
 
 <p align="right">(<a href="#readme-top">back to top</a>)</p>
 
-### Base de Dados
-
-[![Product Name Screen Shot][database-diagram]](#)
+### Database
+<div align="center">
+<img src="https://github.com/estagio-2023/appcasas-db/raw/master/BaseDados/DB_Diagram.png"/>
+</div>
 
 <!-- GETTING STARTED -->
-## Pre Requisitos
+## Pre Requisites
 <ul>
   <li>PostgreSQL</li>
   <li>Git</li>
