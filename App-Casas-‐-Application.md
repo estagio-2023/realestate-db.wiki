@@ -19,58 +19,33 @@
   </p>
 </div>
 
+<!-- About the project -->
+## About the project
+
+<img src="https://github.com/estagio-2023/appcasas-db/raw/master/imagens/product_demo.png"></img>
+
+### Definitions
+- **Property**: property that is inserted in order to be advertised in our application.
+
+- **Seller**: person that works for the real estate agency and that takes care of the bureaucracy and also takes care of the visit requests.
+
+- **Customer**: person that registers and account in our application, in order to announce it's property in the house market.
+
+- **Visit Request**: when a potential buyer submits their details in order to schedule a visit to the property.
 
 
-<!-- Índice -->
-<details>
-  <summary>Índice</summary>
-  <ol>
-    <li>
-      <a href="#about-the-project">Sobre o Projeto</a>
-      <ul>
-        <li><a href="#built-with">Tecnologias</a></li>
-      </ul>
-    </li>
-    <li>
-      <a href="#getting-started">Como começar</a>
-      <ul>
-        <li><a href="#prerequisites">Prerequisitos</a></li>
-        <li><a href="#installation">Instalação</a></li>
-      </ul>
-    </li>
-    <li><a href="#roadmap">Roadmap</a></li>
-    <li><a href="#contact">Contactos</a></li>
-  </ol>
-</details>
+- **Property Type**: the type of property to be advertised.
+(Garage, Room, House, Apartment, Studio)
 
+- **City**: Portugal's cities list
 
+- **Amenities**: Property extras.
+(Laundry, Balcony, Swimming pool, Terrace, Storage room)
 
-<!-- SOBRE O PROJETO -->
-## Sobre o Projeto
-
-[![Product Name Screen Shot][product-screenshot]](#)
-
-### Definições
-- **Imóvel**: propriedade que é inserida por forma a ser anunciada na aplicação.
-
-- **Vendedor**: pessoa da agência imobiliária que trata da burocracia e de mostrar a casa.
-
-- **Cliente**: aquele que se regista na aplicação para posteriormente anunciar o seu imóvel.
-
-- **Pedido de Visita**: quando um potêncial comprador submete os seus dados por forma a agendar uma visita ao imóvel.
-
-- **Tipo de Imóvel**: o tipo de propriedade a ser anunciada.
-(Garagem, Quarto, Moradia, Apartamento, Estúdio)
-
-- **Cidades**: Lista de cidades de Portugal
-
-- **Comodidades**: o tipo de extras que a propriedade tem.
-(Lavandaria, Varanda, Piscina, Terraço, Arrecadação)
-
-- **Tipologia**: número de assoalhadas de uma propriedade (se aplicável)
+- **Typology**: number of rooms in a property (if applicable)
 (T0, T1, T2, T3, T4, T5)
 
-### Regras de Negócio
+### Business Rules
 Os vendedores estão associados a um imóvel, por forma a ficarem responsáveis pelas visitas e burocracias, no caso de uma proposta para aquisição da propriedade.
 Cada imóvel anunciado possui um vendedor associado.
 
