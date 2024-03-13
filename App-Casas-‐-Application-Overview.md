@@ -99,17 +99,17 @@ Para este projeto, será necessário seguir os passos abaixo:
 <!-- ROADMAP -->
 ## Roadmap
 
-- [ ] Base de Dados
+- [X] Base de Dados
     - [X] Desenho do Modelo de Dados | Diagrama
-    - [ ] Desenvolvimento do Código para Criar a BD
-    - [ ] Documentação
+    - [X] Desenvolvimento do Código para Criar a BD
+    - [X] Documentação
 - [ ] Back-End
 - [ ] Front-End
 
 <p align="right">(<a href="#readme-top">back to top</a>)</p>
 
 <!-- CONTACTOS -->
-## Contactos
+## Contacts
 
 Your Name - email@email_client.com
 
