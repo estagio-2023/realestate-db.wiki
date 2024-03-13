@@ -4,7 +4,7 @@
 <br />
 <div align="center">
   <a href="https://github.com/silva096/app-casas">
-    <img src="imagens/logo/casas-high-resolution-logo.png" alt="Logo" width="180" height="150">
+    <img src="![image](https://github.com/estagio-2023/appcasas-db/assets/154329717/b6e5d356-4782-47ee-8f51-6cdb81f03c0b)" alt="Logo" width="180" height="150">
   </a>
 
 <h3 align="center">Aplicação Casas</h3>
